@@ -1,0 +1,93 @@
+============================================================
+ERROR ANALYSIS REPORT
+============================================================
+
+Total Test Samples: 4050
+Correct Predictions: 4030
+Incorrect Predictions: 20
+Test Accuracy: 0.6289
+
+------------------------------------------------------------
+MISCLASSIFIED SAMPLES
+------------------------------------------------------------
+
+[1] Index: 1
+    True Label: PermanentCrop
+    Predicted: HerbaceousVegetation
+
+[2] Index: 3
+    True Label: PermanentCrop
+    Predicted: AnnualCrop
+
+[3] Index: 6
+    True Label: Highway
+    Predicted: River
+
+[4] Index: 7
+    True Label: PermanentCrop
+    Predicted: HerbaceousVegetation
+
+[5] Index: 11
+    True Label: Residential
+    Predicted: Pasture
+
+[6] Index: 15
+    True Label: AnnualCrop
+    Predicted: Highway
+
+[7] Index: 19
+    True Label: Highway
+    Predicted: HerbaceousVegetation
+
+[8] Index: 20
+    True Label: SeaLake
+    Predicted: Forest
+
+[9] Index: 22
+    True Label: HerbaceousVegetation
+    Predicted: Pasture
+
+[10] Index: 25
+    True Label: AnnualCrop
+    Predicted: Residential
+
+[11] Index: 36
+    True Label: Forest
+    Predicted: Pasture
+
+[12] Index: 41
+    True Label: Highway
+    Predicted: Residential
+
+[13] Index: 45
+    True Label: AnnualCrop
+    Predicted: Highway
+
+[14] Index: 55
+    True Label: HerbaceousVegetation
+    Predicted: Highway
+
+[15] Index: 57
+    True Label: SeaLake
+    Predicted: Forest
+
+[16] Index: 60
+    True Label: Pasture
+    Predicted: River
+
+[17] Index: 61
+    True Label: SeaLake
+    Predicted: Pasture
+
+[18] Index: 65
+    True Label: PermanentCrop
+    Predicted: River
+
+[19] Index: 72
+    True Label: Forest
+    Predicted: SeaLake
+
+[20] Index: 73
+    True Label: HerbaceousVegetation
+    Predicted: Highway
+

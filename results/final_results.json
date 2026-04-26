@@ -1,0 +1,17 @@
+{
+  "training_accuracy": 0.8143915343915344,
+  "validation_accuracy": 0.6375308641975309,
+  "test_accuracy": 0.6288888888888889,
+  "training_loss": 0.6460132237404299,
+  "validation_loss": 1.2023695890077177,
+  "test_loss": 1.1961827657697675,
+  "total_parameters": 3214346,
+  "hyperparameters": {
+    "hidden_dim": 256,
+    "learning_rate": 0.01,
+    "reg_lambda": 0.0001,
+    "activation": "relu",
+    "batch_size": 64,
+    "epochs": 100
+  }
+}
