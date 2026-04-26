@@ -162,30 +162,15 @@ python main_search.py \
 - 测试时需确保 `--hidden_dim`、`--activation` 等参数与训练时一致
 - 超参数搜索会产生大量训练任务，请合理设置搜索空间
 
-## 模型权重与实验报告
-
-### 预训练模型权重
+## 模型权重
 
 | 文件 | 说明 | 下载链接 |
 |-----|------|---------|
-| `best_model.npz` | 最优模型权重 | **[Google Drive链接 - 待补充]** |
+| `best_model.npz` | 最优模型权重 | https://drive.google.com/file/d/17NaiYwenLKykNuGpZ4zokttS0HAmAVj3/view?usp=drive_link |
 
-### 实验报告
+## 代码仓库
 
-详细实验报告（PDF格式）包含：
-- 训练/验证 Loss 曲线
-- 验证集 Accuracy 曲线
-- 第一层权重可视化及分析
-- 混淆矩阵结果
-- 错例分析与讨论
-
-**实验报告下载链接**: **[待补充]**
-
-### GitHub 仓库
-
-代码已开源至 GitHub：
-
-**仓库链接**: **[https://github.com/你的用户名/你的仓库名 - 待补充]**
+**GitHub**: https://github.com/goldenjet-11/Three-layer-Neural-Network-Classifier
 
 ---
 
